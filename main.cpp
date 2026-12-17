@@ -1,4 +1,6 @@
-int main() {;
+
+int main() {
+cout << "Hello World!";
 cout << "hello world1";
 cout << "hello world2";
 cout << "hello world3";
